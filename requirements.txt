@@ -1,0 +1,7 @@
+# RDC-PC-Assistant-Dynamics Requirements
+# Add your project dependencies here
+
+# Example dependencies:
+# requests>=2.28.0
+# flask>=2.0.0
+# sqlalchemy>=1.4.0
